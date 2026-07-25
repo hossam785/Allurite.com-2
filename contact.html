@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا | Allurite</title>
+  <meta name="description" content="تواصل مع فريق خبراء Allurite لبدء مشروعك البرمجي أو الحصول على استشارة تقنية مخصصة.">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polygon points='12 2 2 7 12 12 22 7 12 2'/><polyline points='2 17 12 22 22 17'/><polyline points='2 12 12 17 22 12'/></svg>">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.29/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-icon"><i data-lucide="layers"></i></div>
+          <span>Allurite</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="about.html" class="nav-link">عن الشركة</a></li>
+          <li><a href="services.html" class="nav-link">الخدمات</a></li>
+          <li><a href="portfolio.html" class="nav-link">أعمالنا</a></li>
+          <li><a href="careers.html" class="nav-link">الوظائف</a></li>
+          <li><a href="blog.html" class="nav-link">المدونة</a></li>
+          <li><a href="contact.html" class="nav-link active">اتصل بنا</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-primary"><span>طلب استشارة</span><i data-lucide="arrow-left"></i></a>
+          <button class="mobile-toggle" id="mobileToggle"><i data-lucide="menu"></i></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 4rem); background: var(--bg-surface-alt);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i data-lucide="mail"></i><span>تواصل مباشر</span></div>
+        <h1 class="section-title">دعنا نناقش <span class="gradient-text">تفاصيل مشروعك البرمجي</span></h1>
+        <p class="section-description">فريقنا يسعد باستقبال استفساراتك وتقديم دراسة واستشارة تقنية مجانية وخطة نطاق عمل خلال 24 ساعة.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="gap: 4rem; align-items: start;">
+        
+        <!-- Contact Form -->
+        <div class="glass-card" style="padding: 2.5rem;">
+          <h2 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">أرسل لنا تفاصيل مشروعك</h2>
+          <form id="contactForm">
+            <div class="form-group">
+              <label class="form-label" for="fullname">الاسم الكامل *</label>
+              <input type="text" id="fullname" class="form-control" placeholder="أدخل اسمك الكريم" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">البريد الإلكتروني *</label>
+              <input type="email" id="email" class="form-control" placeholder="name@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">رقم الهاتف / الواتساب</label>
+              <input type="tel" id="phone" class="form-control" placeholder="+966 50 000 0000" dir="ltr">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="service">نوع الخدمة المطلوبة</label>
+              <select id="service" class="form-control">
+                <option value="web">تطوير تطبيق ويب / موقع سحابي</option>
+                <option value="mobile">تطبيق موبايل (iOS / Android)</option>
+                <option value="enterprise">نظام شركات مخصص (ERP / CRM)</option>
+                <option value="saas">تطوير منتج SaaS سحابي</option>
+                <option value="ai">حلول ودمج الذكاء الاصطناعي</option>
+                <option value="design">تصميم واجهات UI/UX</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="message">تفاصيل المشروع والميزانية المتوقعة *</label>
+              <textarea id="message" class="form-control" placeholder="اكتب نبذة مختصرة عن المشروع، الأهداف، والميزات الأساسية..." required style="min-height: 120px;"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">
+              <span>إرسال الطلب الآن</span>
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+
+        <!-- Contact Info & Office Locations -->
+        <div>
+          <h2 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">معلومات التواصل والشركاء</h2>
+          
+          <div style="display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 2.5rem;">
+            <div class="glass-card" style="display: flex; align-items: center; gap: 1.25rem; padding: 1.5rem;">
+              <div style="width: 50px; height: 50px; border-radius: var(--radius-md); background: var(--primary-glow); color: var(--primary-light); display: flex; align-items: center; justify-content: center; font-size: 1.25rem;">
+                <i data-lucide="mail"></i>
+              </div>
+              <div>
+                <div style="font-size: 0.825rem; color: var(--text-muted);">البريد الإلكتروني المباشر</div>
+                <strong style="font-size: 1.05rem; color: var(--text-primary);">info@allurite.com</strong>
+              </div>
+            </div>
+
+            <div class="glass-card" style="display: flex; align-items: center; gap: 1.25rem; padding: 1.5rem;">
+              <div style="width: 50px; height: 50px; border-radius: var(--radius-md); background: var(--primary-glow); color: var(--primary-light); display: flex; align-items: center; justify-content: center; font-size: 1.25rem;">
+                <i data-lucide="phone"></i>
+              </div>
+              <div>
+                <div style="font-size: 0.825rem; color: var(--text-muted);">الهاتف والواتساب المباشر</div>
+                <strong style="font-size: 1.05rem; color: var(--text-primary);" dir="ltr">+966 50 000 0000</strong>
+              </div>
+            </div>
+
+            <div class="glass-card" style="display: flex; align-items: center; gap: 1.25rem; padding: 1.5rem;">
+              <div style="width: 50px; height: 50px; border-radius: var(--radius-md); background: var(--primary-glow); color: var(--primary-light); display: flex; align-items: center; justify-content: center; font-size: 1.25rem;">
+                <i data-lucide="map-pin"></i>
+              </div>
+              <div>
+                <div style="font-size: 0.825rem; color: var(--text-muted);">المقر الرئيسي</div>
+                <strong style="font-size: 1.05rem; color: var(--text-primary);">الرياض، حي العقيق الرقمي، برج التقنية</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Google Maps Frame Mockup -->
+          <div class="glass-card" style="padding: 1.5rem; overflow: hidden; position: relative;">
+            <div style="height: 200px; border-radius: var(--radius-lg); background: var(--bg-surface-alt); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.75rem; border: 1px dashed var(--border-color);">
+              <i data-lucide="map" style="width: 44px; height: 44px; color: var(--accent);"></i>
+              <div style="font-weight: 700; color: var(--text-primary);">موقع المقر على الخريطة</div>
+              <span class="tag-pill">الرياض - طريق الملك فهد</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick FAQ Section -->
+  <section class="section" style="background: var(--bg-surface-alt);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i data-lucide="help-circle"></i><span>أسئلة تهمك قبل التواصل</span></div>
+        <h2 class="section-title">إجابات على <span class="gradient-text">الاستفسارات الشائعة</span></h2>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+        <div class="faq-accordion">
+          <div class="faq-item active">
+            <button class="faq-question">
+              <span>كم يستغرق بناء تطبيق أو منصة سحابية؟</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>يعتمد الزمن على حجم ونطاق المشروع. عادة يستغرق بناء الـ MVP من 4 إلى 8 أسابيع، بينما تستغرق المنصات المؤسسية من 3 إلى 6 أشهر بنظام التسليم التدريجي السريع.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>هل تقدمون اتفاقيات عدم إفصاح (NDA) لحماية أفكار المشاريع؟</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>نعم، نلتزم بتوقيع اتفاقية حفظ السرية والملكية الفكرية (NDA) رسمياً قبل مناقشة أية تفاصيل أو ملفات خاصة بمشروعك.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>هل تشمل الخدمات الدعم الفني والصيانة بعد الإطلاق؟</span>
+              <i data-lucide="chevron-down" class="faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+              <p>نعم، نقدم فترة ضمان ودعم فني مجاني كامل بعد الإطلاق، بالإضافة إلى خطط صيانة وتحديث مستمر وتطوير السيرفرات السحابية حسب الطلب.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="logo-icon">
+              <i data-lucide="layers"></i>
+            </div>
+            <span>Allurite</span>
+          </a>
+          <p class="footer-brand-desc">
+            وكالة برمجيات وحلول رقمية رائدة متخصصة في تصميم وتطوير تطبيقات الويب والموبايل والأنظمة الذكية للمؤسسات والشركات الناشئة.
+          </p>
+          <div class="footer-socials">
+            <a href="https://facebook.com" target="_blank" class="social-icon facebook" aria-label="Facebook" title="فيسبوك"><i data-lucide="facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon instagram" aria-label="Instagram" title="انستجرام"><i data-lucide="instagram"></i></a>
+            <a href="https://wa.me/966500000000" target="_blank" class="social-icon whatsapp" aria-label="WhatsApp" title="واتساب"><i data-lucide="message-circle"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon linkedin" aria-label="LinkedIn" title="لينكد إن"><i data-lucide="linkedin"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon twitter" aria-label="Twitter X" title="تويتر X"><i data-lucide="twitter"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">الصفحات الرئيسية</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">الرئيسية</a></li>
+            <li><a href="about.html" class="footer-link">عن Allurite</a></li>
+            <li><a href="services.html" class="footer-link">الخدمات البرمجية</a></li>
+            <li><a href="portfolio.html" class="footer-link">معرض الأعمال</a></li>
+            <li><a href="careers.html" class="footer-link">الوظائف والانضمام</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">الخدمات والحلول</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">تطبيقات الويب والمواقع</a></li>
+            <li><a href="services.html" class="footer-link">تطبيقات iOS & Android</a></li>
+            <li><a href="services.html" class="footer-link">أنظمة الشركات ERP & CRM</a></li>
+            <li><a href="services.html" class="footer-link">حلول الذكاء الاصطناعي</a></li>
+            <li><a href="services.html" class="footer-link">أنظمة SaaS السحابية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">تواصل معنا</h4>
+          <ul class="footer-links" style="gap: 1rem;">
+            <li style="display: flex; align-items: center; gap: 0.6rem; color: var(--text-muted); font-size: 0.9rem;">
+              <i data-lucide="mail" style="color: var(--primary-light);"></i>
+              <span>info@allurite.com</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 0.6rem; color: var(--text-muted); font-size: 0.9rem;">
+              <i data-lucide="phone" style="color: var(--primary-light);"></i>
+              <span>+966 50 000 0000</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 0.6rem; color: var(--text-muted); font-size: 0.9rem;">
+              <i data-lucide="map-pin" style="color: var(--primary-light);"></i>
+              <span>الرياض، المملكة العربية السعودية</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 جميع الحقوق محفوظة لشركة <strong>Allurite Digital Solutions</strong>.
+        </div>
+        <div class="footer-legal">
+          <a href="privacy.html" class="footer-link">سياسة الخصوصية</a>
+          <a href="terms.html" class="footer-link">الشروط والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

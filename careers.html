@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الوظائف والانضمام للفريق | Allurite</title>
+  <meta name="description" content="انضم إلى فريق Allurite المتميز وساهم في بناء أحدث الحلول الرقمية والأنظمة البرمجية.">
+  
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563eb' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polygon points='12 2 2 7 12 12 22 7 12 2'/><polyline points='2 17 12 22 22 17'/><polyline points='2 12 12 17 22 12'/></svg>">
+
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.29/dist/lenis.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="brand-logo">
+          <div class="logo-icon"><i data-lucide="layers"></i></div>
+          <span>Allurite</span>
+        </a>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+          <li><a href="about.html" class="nav-link">عن الشركة</a></li>
+          <li><a href="services.html" class="nav-link">الخدمات</a></li>
+          <li><a href="portfolio.html" class="nav-link">أعمالنا</a></li>
+          <li><a href="careers.html" class="nav-link active">الوظائف</a></li>
+          <li><a href="blog.html" class="nav-link">المدونة</a></li>
+          <li><a href="contact.html" class="nav-link">اتصل بنا</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-primary"><span>طلب استشارة</span><i data-lucide="arrow-left"></i></a>
+          <button class="mobile-toggle" id="mobileToggle"><i data-lucide="menu"></i></button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Banner -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 4rem); background: var(--bg-surface-alt);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i data-lucide="users"></i><span>الانضمام للفريق</span></div>
+        <h1 class="section-title">ابنِ مسيرتك المهنية مع <span class="gradient-text">فريق Allurite</span></h1>
+        <p class="section-description">نبحث دائماً عن العقول المبدعة والمهندسين الشغوفين لبناء تقنيات تعيد تشكيل المستقبل.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Culture (ثقافة الشركة) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i data-lucide="heart"></i><span>بيئة عملنا</span></div>
+        <h2 class="section-title">ثقافة تعتمد على <span class="gradient-text">الابتكار والحرية الهندسية</span></h2>
+        <p class="section-description">في Allurite، نؤمن بأن أفضل المنتجات تُبنى عندما يُمنح المهندسون والمصممون الاستقلالية الكاملة للابتكار والتألق.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="glass-card" style="text-align: center;">
+          <div class="service-icon-box" style="margin: 0 auto 1.25rem auto;"><i data-lucide="zap"></i></div>
+          <h3 class="service-title">حرية التجربة والابتكار</h3>
+          <p class="service-desc">نشجع جميع أعضاء الفريق على تجربة أحدث التقنيات واقتراح معمارية برمجية جديدة دون بيروقراطية.</p>
+        </div>
+        <div class="glass-card" style="text-align: center;">
+          <div class="service-icon-box" style="margin: 0 auto 1.25rem auto;"><i data-lucide="smile"></i></div>
+          <h3 class="service-title">التوازن والعمل المرن</h3>
+          <p class="service-desc">نركز على النتائج والجودة بدلاً من ساعات الجلوس. خيارات عمل مرنة بالكامل (عن بُعد أو هجين).</p>
+        </div>
+        <div class="glass-card" style="text-align: center;">
+          <div class="service-icon-box" style="margin: 0 auto 1.25rem auto;"><i data-lucide="trending-up"></i></div>
+          <h3 class="service-title">تطوير مستمر وميزانية تعلم</h3>
+          <p class="service-desc">نوفر ميزانية سنوية مخصصة لكل موظف لشراء الكورسات، الكتب، وحضور المؤتمرات التقنية العالمية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits & Perks (مميزات العمل) -->
+  <section class="section" style="background: var(--bg-surface-alt);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i data-lucide="gift"></i><span>مزايا ومنافع الموظفين</span></div>
+        <h2 class="section-title">لماذا ستعشق <span class="gradient-text">العمل معنا؟</span></h2>
+      </div>
+
+      <div class="grid grid-4">
+        <div class="glass-card">
+          <i data-lucide="globe" style="width: 36px; height: 36px; color: var(--accent); margin-bottom: 1rem;"></i>
+          <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">عمل عن بُعد مرن</h4>
+          <p style="font-size: 0.875rem; color: var(--text-secondary);">امكانية العمل من أي مكان في العالم بالتنسيق مع الفريق.</p>
+        </div>
+        <div class="glass-card">
+          <i data-lucide="shield-check" style="width: 36px; height: 36px; color: var(--accent); margin-bottom: 1rem;"></i>
+          <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">تأمين طبي فئة VIP</h4>
+          <p style="font-size: 0.875rem; color: var(--text-secondary);">تغطية صحية شاملة لك ولأفراد أسرتك في أفضل مستشفيات المنطقة.</p>
+        </div>
+        <div class="glass-card">
+          <i data-lucide="award" style="width: 36px; height: 36px; color: var(--accent); margin-bottom: 1rem;"></i>
+          <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">مكافآت وأسهم أداء</h4>
+          <p style="font-size: 0.875rem; color: var(--text-secondary);">حوافز مالية ربع سنوية وبرامج مشاركة الأرباح للمتميزين.</p>
+        </div>
+        <div class="glass-card">
+          <i data-lucide="laptop" style="width: 36px; height: 36px; color: var(--accent); margin-bottom: 1rem;"></i>
+          <h4 style="font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem;">أحدث أجهزة ومعدات</h4>
+          <p style="font-size: 0.875rem; color: var(--text-secondary);">أحدث أجهزة MacBook Pro وشاشات عريضة فور انضمامك.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Open Positions (الوظائف المتاحة) -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag"><i data-lucide="briefcase"></i><span>الفرص المتاحة</span></div>
+        <h2 class="section-title">الوظائف الشاغرة <span class="gradient-text">حالياً</span></h2>
+      </div>
+
+      <div style="max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.5rem;">
+        
+        <!-- Job 1 -->
+        <div class="glass-card" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;">
+          <div>
+            <div style="font-size: 0.8rem; font-weight: 700; color: var(--accent); text-transform: uppercase;">Full-Time • Remote / Hybrid</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.35rem 0;">Senior Full-Stack Engineer (Next.js & Node)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">خبرة لا تقل عن 5 سنوات في بناء تطبيقات الويب السحابية ذات الحمولة العالية وبنيات Microservices.</p>
+          </div>
+          <a href="contact.html?job=fullstack" class="btn btn-primary"><span>تقدم الآن</span><i data-lucide="send"></i></a>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="glass-card" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;">
+          <div>
+            <div style="font-size: 0.8rem; font-weight: 700; color: var(--accent); text-transform: uppercase;">Full-Time • Riyadh / Hybrid</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.35rem 0;">Senior Mobile Developer (Flutter / iOS)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">خبرة في بناء وتطوير تطبيقات موبايل بملايين المستخدمين وأداء عالي مع فهم عميق للأنيميشن والأمان.</p>
+          </div>
+          <a href="contact.html?job=mobile" class="btn btn-primary"><span>تقدم الآن</span><i data-lucide="send"></i></a>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="glass-card" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;">
+          <div>
+            <div style="font-size: 0.8rem; font-weight: 700; color: var(--accent); text-transform: uppercase;">Full-Time • Remote</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.35rem 0;">Lead UI/UX Product Designer</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">خبرة في إنشاء Design Systems واختبار سهولة الاستخدام للمنصات المعقدة وبناء تجارب تفاعلية مذهلة.</p>
+          </div>
+          <a href="contact.html?job=uiux" class="btn btn-primary"><span>تقدم الآن</span><i data-lucide="send"></i></a>
+        </div>
+
+        <!-- Job 4 -->
+        <div class="glass-card" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem;">
+          <div>
+            <div style="font-size: 0.8rem; font-weight: 700; color: var(--accent); text-transform: uppercase;">Full-Time • Remote</div>
+            <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0.35rem 0;">DevOps & Cloud Security Architect</h3>
+            <p style="font-size: 0.9rem; color: var(--text-secondary);">إدارة البنى السحابية على AWS/GCP، أتمتة الـ CI/CD pipelines، وضمان المعايير الأمنية العالية.</p>
+          </div>
+          <a href="contact.html?job=devops" class="btn btn-primary"><span>تقدم الآن</span><i data-lucide="send"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="logo-icon">
+              <i data-lucide="layers"></i>
+            </div>
+            <span>Allurite</span>
+          </a>
+          <p class="footer-brand-desc">
+            وكالة برمجيات وحلول رقمية رائدة متخصصة في تصميم وتطوير تطبيقات الويب والموبايل والأنظمة الذكية للمؤسسات والشركات الناشئة.
+          </p>
+          <div class="footer-socials">
+            <a href="https://facebook.com" target="_blank" class="social-icon facebook" aria-label="Facebook" title="فيسبوك"><i data-lucide="facebook"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon instagram" aria-label="Instagram" title="انستجرام"><i data-lucide="instagram"></i></a>
+            <a href="https://wa.me/966500000000" target="_blank" class="social-icon whatsapp" aria-label="WhatsApp" title="واتساب"><i data-lucide="message-circle"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="social-icon linkedin" aria-label="LinkedIn" title="لينكد إن"><i data-lucide="linkedin"></i></a>
+            <a href="https://twitter.com" target="_blank" class="social-icon twitter" aria-label="Twitter X" title="تويتر X"><i data-lucide="twitter"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">الصفحات الرئيسية</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">الرئيسية</a></li>
+            <li><a href="about.html" class="footer-link">عن Allurite</a></li>
+            <li><a href="services.html" class="footer-link">الخدمات البرمجية</a></li>
+            <li><a href="portfolio.html" class="footer-link">معرض الأعمال</a></li>
+            <li><a href="careers.html" class="footer-link">الوظائف والانضمام</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">الخدمات والحلول</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" class="footer-link">تطبيقات الويب والمواقع</a></li>
+            <li><a href="services.html" class="footer-link">تطبيقات iOS & Android</a></li>
+            <li><a href="services.html" class="footer-link">أنظمة الشركات ERP & CRM</a></li>
+            <li><a href="services.html" class="footer-link">حلول الذكاء الاصطناعي</a></li>
+            <li><a href="services.html" class="footer-link">أنظمة SaaS السحابية</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">تواصل معنا</h4>
+          <ul class="footer-links" style="gap: 1rem;">
+            <li style="display: flex; align-items: center; gap: 0.6rem; color: var(--text-muted); font-size: 0.9rem;">
+              <i data-lucide="mail" style="color: var(--primary-light);"></i>
+              <span>info@allurite.com</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 0.6rem; color: var(--text-muted); font-size: 0.9rem;">
+              <i data-lucide="phone" style="color: var(--primary-light);"></i>
+              <span>+966 50 000 0000</span>
+            </li>
+            <li style="display: flex; align-items: center; gap: 0.6rem; color: var(--text-muted); font-size: 0.9rem;">
+              <i data-lucide="map-pin" style="color: var(--primary-light);"></i>
+              <span>الرياض، المملكة العربية السعودية</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 جميع الحقوق محفوظة لشركة <strong>Allurite Digital Solutions</strong>.
+        </div>
+        <div class="footer-legal">
+          <a href="privacy.html" class="footer-link">سياسة الخصوصية</a>
+          <a href="terms.html" class="footer-link">الشروط والأحكام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
